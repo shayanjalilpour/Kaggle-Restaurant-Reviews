@@ -1,0 +1,26 @@
+# Core data science
+numpy>=1.23.0
+pandas>=1.5.0
+scikit-learn>=1.3.0
+
+# Visualisation
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# NLP / Transformers
+transformers>=4.30.0
+torch>=2.0.0          # CPU build is fine; GPU build is a drop-in replacement
+
+# Deep learning (image classification)
+tensorflow>=2.13.0
+tf-keras>=2.13.0      # Required for transformers + TF compatibility
+
+# Image processing
+Pillow>=10.0.0
+
+# Dataset download
+opendatasets>=0.1.22
+
+# Testing
+pytest>=7.4.0
+pytest-cov>=4.1.0
